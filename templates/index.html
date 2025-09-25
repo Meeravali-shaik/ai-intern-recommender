@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title> AI Intern Recommender – Candidate Profile</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  </head>
+  <body>
+    <div class="container-center">
+      <div class="card-root">
+  <h2 style="margin-bottom:12px">{{ _('Internship Recommender — Candidate Profile') }}</h2>
+  <p class="small">{{ _('Fill your details to find PM internship matches.') }}</p>
+
+        <!-- Top tabs for quick navigation between steps -->
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <div class="step-tabs" role="tablist" aria-label="Form sections">
+          <button type="button" class="step-tab active" data-target="1">Core Profile</button>
+          <button type="button" class="step-tab" data-target="2">Skills & Experience</button>
+          <button type="button" class="step-tab" data-target="3">Career Goals</button>
+          <button type="button" class="step-tab" data-target="4">Preferences</button>
+          </div>
+          <div>
+            <form id="lang_form" method="get" style="margin:0">
+              <label class="small">{{ _('Select language') }} </label>
+              <select name="lang" onchange="this.form.submit()">
+                {% for code, name in {'en':'English','hi':'Hindi','ta':'Tamil','bn':'Bengali','gu':'Gujarati','kn':'Kannada','ml':'Malayalam','mr':'Marathi','or':'Oriya','pa':'Punjabi','te':'Telugu','as':'Assamese'}.items() %}
+                  <option value="{{ code }}" {% if code == request.args.get('lang') or (not request.args.get('lang') and current_locale == code) %}selected{% endif %}>{{ name }}</option>
+                {% endfor %}
+              </select>
+            </form>
+          </div>
+        </div>
+
+        <form id="candidate_form" method="post" enctype="multipart/form-data">
+          <!-- Step 1: Core Profile -->
+          <section class="step active" data-step="1">
+            <h3 class="section-title">{{ _('Education Qualification') }}</h3>
+            <div class="field">
+              <label class="floating">{{ _('Highest Qualification') }}</label>
+              <select name="highest_qualification" class="select">
+                <option value="">Select highest qualification</option>
+                {% for d in degree_options %}
+                  <option value="{{ d }}">{{ d }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Specialization / Stream') }}</label>
+              <input name="specialization" class="input" placeholder="e.g., Computer Science" />
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('CGPA / Percentage (optional)') }}</label>
+              <input name="cgpa" class="input" placeholder="e.g., 8.6 or 78%" />
+            </div>
+
+            <div class="step-controls inline-controls" style="margin-top:12px">
+              <button type="button" class="btn-secondary btn-prev" disabled>{{ _('Back') }}</button>
+              <button type="button" class="btn-primary btn-next">{{ _('Next') }}</button>
+            </div>
+          </section>
+
+          <!-- Step 2: Skills & Experience -->
+          <section class="step" data-step="2">
+            <h3 class="section-title">{{ _('Skills & Experience') }}</h3>
+            <div class="field">
+              <label class="floating">{{ _('Completed Courses (add and press Enter)') }}</label>
+              <div id="courses_container" class="skills-tags"></div>
+              <input id="courses_input" class="input" placeholder="e.g., Algorithms" />
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Skills (select multiple)') }}</label>
+              <select name="skills" class="select use-choices" multiple>
+                <optgroup label="Core IT & Software Skills">
+                  <option>Python</option>
+                  <option>Java</option>
+                  <option>C++</option>
+                  <option>SQL</option>
+                  <option>HTML/CSS/JavaScript</option>
+                  <option>Flask</option>
+                  <option>Firebase</option>
+                  <option>TensorFlow</option>
+                  <option>Power BI</option>
+                  <option>Git/GitHub</option>
+                  <option>Google Maps API</option>
+                  <option>Vercel</option>
+                  <option>Linux</option>
+                  <option>Cybersecurity Tools</option>
+                  <option>Machine Learning Algorithms</option>
+                  <option>Data Visualization</option>
+                  <option>AWS</option>
+                  <option>Azure</option>
+                  <option>GCP</option>
+                </optgroup>
+                <optgroup label="Sector-Specific Skills">
+                  <option>EHR</option>
+                  <option>Medical Imaging Analysis</option>
+                  <option>Health Data Analytics</option>
+                  <option>HIPAA Tools</option>
+                  <option>AutoCAD</option>
+                  <option>BIM</option>
+                  <option>Primavera</option>
+                  <option>GIS Mapping</option>
+                  <option>POS Systems</option>
+                  <option>Inventory Management</option>
+                  <option>CRM Platforms</option>
+                  <option>E-commerce APIs</option>
+                  <option>Video Editing</option>
+                  <option>LMS</option>
+                  <option>Animation Software</option>
+                  <option>AR/VR Development</option>
+                  <option>CAN Protocols</option>
+                  <option>Embedded Systems</option>
+                  <option>Vehicle Diagnostics</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Sector-Specific Technical Skills') }}</label>
+              <div class="small">{{ _('Select a sector below and add skills if needed.') }}</div>
+              <select class="select" id="sector_specific">
+                <option value="">Choose sector</option>
+                {% for sec in sector_options %}
+                  <option value="{{ sec }}">{{ sec }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Project Experience / GitHub / Portfolio') }}</label>
+              <input name="portfolio" class="input" placeholder="https://github.com/username" />
+              <div id="projects_list"></div>
+              <div style="margin-top:8px"><button type="button" id="add_project" class="btn-secondary">{{ _('Add Project') }}</button></div>
+            </div>
+
+            <div class="field">
+              <label class="floating">Internship / Workshop History</label>
+              <textarea name="internship_history" class="input" placeholder="Briefly list past internships or workshops"></textarea>
+            </div>
+
+            <div class="step-controls inline-controls" style="margin-top:12px">
+              <button type="button" class="btn-secondary btn-prev">Back</button>
+              <button type="button" class="btn-primary btn-next">Next</button>
+            </div>
+          </section>
+
+          <!-- Step 3: Career Goals -->
+          <section class="step" data-step="3">
+            <h3 class="section-title">{{ _('Career Goals') }}</h3>
+            <div class="field">
+              <label class="floating">{{ _('Short-term Career Goal') }}</label>
+              <textarea name="short_term_goal" class="input"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Preferred Job Role (select multiple)') }}</label>
+              <select name="preferred_role" class="select use-choices" multiple>
+                {% for r in career_goal_options %}
+                  <option value="{{ r }}">{{ r }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="step-controls inline-controls" style="margin-top:12px">
+              <button type="button" class="btn-secondary btn-prev">Back</button>
+              <button type="button" class="btn-primary btn-next">Next</button>
+            </div>
+          </section>
+
+          <!-- Step 4: Preferences -->
+          <section class="step" data-step="4">
+            <h3 class="section-title">{{ _('Preferences') }}</h3>
+            <div class="field">
+              <label class="floating">{{ _('Preferred Sectors') }}</label>
+              <select name="pref_sector" class="select use-choices" multiple>
+                {% for sec in sector_options %}
+                  <option value="{{ sec }}">{{ sec }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Preferred Internship Type') }}</label>
+              <div style="display:flex;gap:12px;margin-top:8px">
+                <label><input type="radio" name="intern_type" value="remote" /> {{ _('Remote') }}</label>
+                <label><input type="radio" name="intern_type" value="onsite" /> {{ _('On-site') }}</label>
+                <label><input type="radio" name="intern_type" value="hybrid" /> {{ _('Hybrid') }}</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Preferred Duration') }}</label>
+              <select name="pref_duration" class="select">
+                <option value="">Select duration</option>
+                <option>{{ _('1 month') }}</option>
+                <option>{{ _('2-3 months') }}</option>
+                <option>{{ _('6 months') }}</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Location Preference (select multiple)') }}</label>
+              <select name="pref_location" class="select use-choices" multiple>
+                {% for loc in location_options %}
+                  <option value="{{ loc }}">{{ loc }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="floating">{{ _('Willingness to Relocate') }}</label>
+              <select name="willing_to_relocate" class="select">
+                <option value="">{{ _('Select') }}</option>
+                <option>{{ _('Yes') }}</option>
+                <option>{{ _('No') }}</option>
+                <option>{{ _('Maybe') }}</option>
+              </select>
+            </div>
+
+            <div class="step-controls inline-controls" style="margin-top:12px">
+              <button type="button" class="btn-secondary btn-prev">{{ _('Back') }}</button>
+              <button type="submit" class="btn-primary">{{ _('Submit Profile') }}</button>
+            </div>
+          </section>
+        </form>
+
+        {% if results is not none %}
+          <div style="margin-top:18px">
+            <h4>Recommendations ({{ results|length }})</h4>
+            {% for r in results %}
+              <div style="border:1px solid #eef2f6;padding:12px;border-radius:10px;margin-bottom:8px">
+                <div style="display:flex;justify-content:space-between">
+                  <div><strong>{{ r.internship.title }}</strong> <div class="small">{{ r.internship.get('sector','') }}</div></div>
+                </div>
+                <div class="small">{{ r.internship.description }}</div>
+                <div style="margin-top:8px;text-align:right">
+                  {% set apply_href = r.internship.get('apply_link') or r.internship.get('url') or '#' %}
+                  <a class="btn-primary" href="{{ apply_href }}" target="_blank" rel="noopener">{{ _('Apply') }}</a>
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+      </div>
+    </div>
+        <script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+        <script src="/static/js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+/* Minimalist PM Internship Portal styles */
+:root{
+  --bg: #c2601f;
+  --card-bg: #ffffff;
+  --primary-red: #C8102E; /* Royal Red */
+  --primary-red-dark: #8B0F1A;
+  --gold: #FFD700;
+  --muted: #f4f2f1;
+  --text: #111827;
+  --card-shadow: 0 8px 30px rgba(17,24,39,0.06);
+}
+body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text);}
+.container-center{max-width:880px; margin:28px auto; padding:12px}
+.card-root{background:var(--card-bg); border-radius:12px; box-shadow:var(--card-shadow); padding:22px; display:block}
+.section-title{color:var(--card-bg); background:linear-gradient(90deg,var(--primary-red),var(--primary-red-dark)); display:inline-block; padding:6px 12px; border-radius:8px; color:#fff; font-weight:600}
+.field{margin-bottom:14px}
+.input, .select, textarea{width:100%; padding:10px 12px; border:1px solid #e6e0da; border-radius:8px; background:#fff; outline:none; font-size:14px}
+.input:focus, .select:focus, textarea:focus{box-shadow:0 8px 24px rgba(200,16,46,0.06); border-color:var(--primary-red)}
+label.floating{display:block; font-size:13px; color:#6b7280; margin-bottom:6px}
+.small{font-size:13px; color:#6b7280}
+.btn-primary{background:var(--primary-red); color:var(--card-bg); border:none; padding:10px 16px; border-radius:8px; font-weight:600}
+.btn-primary:hover{background:var(--primary-red-dark)}
+.btn-secondary{background:transparent; border:1px solid var(--gold); padding:8px 12px; border-radius:8px; color:var(--primary-red); font-weight:600}
+.skills-tags{display:flex; gap:8px; flex-wrap:wrap}
+.tag{padding:6px 10px; background:#fff7e6; border:1px solid #f0d98a; border-radius:999px; font-size:13px}
+.tag-remove{background:transparent;border:0;margin-left:6px;color:var(--primary-red);cursor:pointer}
+.drag-drop{border:1px dashed #ecd8c8; border-radius:8px; padding:18px; text-align:center; background:transparent; position:relative}
+.drop-text{font-size:14px;color:#6b7280}
+.preview{margin-top:10px; font-size:13px}
+.step{display:none}
+.step.active{display:block}
+.step-controls{margin-top:12px}
+/* Inline side-by-side controls */
+.inline-controls{display:flex;justify-content:flex-end;gap:10px}
+.inline-controls .btn-secondary[disabled]{opacity:0.5;cursor:not-allowed}
+.inline-controls .btn-secondary{min-width:100px}
+.inline-controls .btn-primary{min-width:120px}
+
+/* Top step tabs */
+.step-tabs{display:flex;gap:10px;margin-bottom:16px}
+.step-tab{background:transparent;border:1px solid rgba(200,16,46,0.08);padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--primary-red)}
+.step-tab:hover{background:rgba(200,16,46,0.04)}
+.step-tab.active{background:linear-gradient(90deg,var(--primary-red),var(--primary-red-dark));color:#fff;border-color:transparent}
+/* Keep native select visually compact even with many options */
+select{max-height:320px}
+@media(max-width:600px){
+  .container-center{padding:8px}
+}

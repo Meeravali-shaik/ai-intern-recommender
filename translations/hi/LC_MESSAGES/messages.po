@@ -1,0 +1,163 @@
+# Hindi translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-09-21 22:49+0530\n"
+"PO-Revision-Date: 2025-09-21 22:49+0530\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: hi <LL@li.org>\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: templates/index.html:14
+msgid "Internship Recommender — Candidate Profile"
+msgstr "इंटर्नशिप अनुशंसक - उम्मीदवार प्रोफ़ाइल"
+
+#: templates/index.html:15
+msgid "Fill your details to find PM internship matches."
+msgstr "पीएम इंटर्नशिप मैच खोजने के लिए अपना विवरण भरें।"
+
+#: templates/index.html:27
+msgid "Select language"
+msgstr "भाषा चुने"
+
+#: templates/index.html:40
+msgid "Education Qualification"
+msgstr "शिक्षा योग्यता"
+
+#: templates/index.html:42
+msgid "Highest Qualification"
+msgstr "सर्वोच्च योग्यता"
+
+#: templates/index.html:52
+msgid "Specialization / Stream"
+msgstr "विशेषज्ञता / धारा"
+
+#: templates/index.html:57
+msgid "CGPA / Percentage (optional)"
+msgstr "सीजीपीए / प्रतिशत (वैकल्पिक)"
+
+#: templates/index.html:62 templates/index.html:227
+msgid "Back"
+msgstr "पीछे"
+
+#: templates/index.html:63
+msgid "Next"
+msgstr "अगला"
+
+#: templates/index.html:69
+msgid "Skills & Experience"
+msgstr "कौशल और अनुभव"
+
+#: templates/index.html:71
+msgid "Completed Courses (add and press Enter)"
+msgstr "पूर्ण पाठ्यक्रम (जोड़ें और दबाएं दर्ज करें)"
+
+#: templates/index.html:77
+msgid "Skills (select multiple)"
+msgstr "कौशल (कई का चयन करें)"
+
+#: templates/index.html:125
+msgid "Sector-Specific Technical Skills"
+msgstr "क्षेत्र-विशिष्ट तकनीकी कौशल"
+
+#: templates/index.html:126
+msgid "Select a sector below and add skills if needed."
+msgstr "नीचे एक क्षेत्र का चयन करें और यदि आवश्यक हो तो कौशल जोड़ें।"
+
+#: templates/index.html:136
+msgid "Project Experience / GitHub / Portfolio"
+msgstr "परियोजना का अनुभव / github / पोर्टफोलियो"
+
+#: templates/index.html:139
+msgid "Add Project"
+msgstr "प्रोजेक्ट जोड़ें"
+
+#: templates/index.html:155
+msgid "Career Goals"
+msgstr "करियर के लक्ष्य"
+
+#: templates/index.html:157
+msgid "Short-term Career Goal"
+msgstr "अल्पकालिक कैरियर लक्ष्य"
+
+#: templates/index.html:162
+msgid "Preferred Job Role (select multiple)"
+msgstr "पसंदीदा नौकरी की भूमिका (कई का चयन करें)"
+
+#: templates/index.html:178
+msgid "Preferences"
+msgstr "वरीयताएँ"
+
+#: templates/index.html:180
+msgid "Preferred Sectors"
+msgstr "पसंदीदा क्षेत्र"
+
+#: templates/index.html:189
+msgid "Preferred Internship Type"
+msgstr "पसंदीदा इंटर्नशिप प्रकार"
+
+#: templates/index.html:191
+msgid "Remote"
+msgstr "दूर"
+
+#: templates/index.html:192
+msgid "On-site"
+msgstr "साइट पर"
+
+#: templates/index.html:193
+msgid "Hybrid"
+msgstr "हाइब्रिड"
+
+#: templates/index.html:198
+msgid "Preferred Duration"
+msgstr "पसंदीदा अवधि"
+
+#: templates/index.html:201
+msgid "1 month"
+msgstr "1 महीना"
+
+#: templates/index.html:202
+msgid "2-3 months"
+msgstr "2-3 महीने"
+
+#: templates/index.html:203
+msgid "6 months"
+msgstr "6 महीने"
+
+#: templates/index.html:208
+msgid "Location Preference (select multiple)"
+msgstr "स्थान वरीयता (एकाधिक का चयन करें)"
+
+#: templates/index.html:217
+msgid "Willingness to Relocate"
+msgstr "स्थानांतरित करने की इच्छा"
+
+#: templates/index.html:219
+msgid "Select"
+msgstr "चुनना"
+
+#: templates/index.html:220
+msgid "Yes"
+msgstr "हाँ"
+
+#: templates/index.html:221
+msgid "No"
+msgstr "नहीं"
+
+#: templates/index.html:222
+msgid "Maybe"
+msgstr "शायद"
+
+#: templates/index.html:228
+msgid "Submit Profile"
+msgstr "प्रोफ़ाइल सबमिट करें"

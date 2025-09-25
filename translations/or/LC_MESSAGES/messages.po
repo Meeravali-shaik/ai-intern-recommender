@@ -1,0 +1,164 @@
+# Odia translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-09-21 22:49+0530\n"
+"PO-Revision-Date: 2025-09-21 22:50+0530\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: or\n"
+"Language-Team: or <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: templates/index.html:14
+msgid "Internship Recommender — Candidate Profile"
+msgstr ""
+
+#: templates/index.html:15
+msgid "Fill your details to find PM internship matches."
+msgstr ""
+
+#: templates/index.html:27
+msgid "Select language"
+msgstr ""
+
+#: templates/index.html:40
+msgid "Education Qualification"
+msgstr ""
+
+#: templates/index.html:42
+msgid "Highest Qualification"
+msgstr ""
+
+#: templates/index.html:52
+msgid "Specialization / Stream"
+msgstr ""
+
+#: templates/index.html:57
+msgid "CGPA / Percentage (optional)"
+msgstr ""
+
+#: templates/index.html:62 templates/index.html:227
+msgid "Back"
+msgstr ""
+
+#: templates/index.html:63
+msgid "Next"
+msgstr ""
+
+#: templates/index.html:69
+msgid "Skills & Experience"
+msgstr ""
+
+#: templates/index.html:71
+msgid "Completed Courses (add and press Enter)"
+msgstr ""
+
+#: templates/index.html:77
+msgid "Skills (select multiple)"
+msgstr ""
+
+#: templates/index.html:125
+msgid "Sector-Specific Technical Skills"
+msgstr ""
+
+#: templates/index.html:126
+msgid "Select a sector below and add skills if needed."
+msgstr ""
+
+#: templates/index.html:136
+msgid "Project Experience / GitHub / Portfolio"
+msgstr ""
+
+#: templates/index.html:139
+msgid "Add Project"
+msgstr ""
+
+#: templates/index.html:155
+msgid "Career Goals"
+msgstr ""
+
+#: templates/index.html:157
+msgid "Short-term Career Goal"
+msgstr ""
+
+#: templates/index.html:162
+msgid "Preferred Job Role (select multiple)"
+msgstr ""
+
+#: templates/index.html:178
+msgid "Preferences"
+msgstr ""
+
+#: templates/index.html:180
+msgid "Preferred Sectors"
+msgstr ""
+
+#: templates/index.html:189
+msgid "Preferred Internship Type"
+msgstr ""
+
+#: templates/index.html:191
+msgid "Remote"
+msgstr ""
+
+#: templates/index.html:192
+msgid "On-site"
+msgstr ""
+
+#: templates/index.html:193
+msgid "Hybrid"
+msgstr ""
+
+#: templates/index.html:198
+msgid "Preferred Duration"
+msgstr ""
+
+#: templates/index.html:201
+msgid "1 month"
+msgstr ""
+
+#: templates/index.html:202
+msgid "2-3 months"
+msgstr ""
+
+#: templates/index.html:203
+msgid "6 months"
+msgstr ""
+
+#: templates/index.html:208
+msgid "Location Preference (select multiple)"
+msgstr ""
+
+#: templates/index.html:217
+msgid "Willingness to Relocate"
+msgstr ""
+
+#: templates/index.html:219
+msgid "Select"
+msgstr ""
+
+#: templates/index.html:220
+msgid "Yes"
+msgstr ""
+
+#: templates/index.html:221
+msgid "No"
+msgstr ""
+
+#: templates/index.html:222
+msgid "Maybe"
+msgstr ""
+
+#: templates/index.html:228
+msgid "Submit Profile"
+msgstr ""
+

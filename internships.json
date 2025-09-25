@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Software Engineering Intern",
+    "description": "Work on backend services using Python, Flask, REST APIs, and SQL. Collaborate with engineers to build scalable systems.",
+    "skills": ["python", "flask", "sql", "rest"]
+  },
+  {
+    "id": 2,
+    "title": "Data Science Intern",
+    "description": "Perform data analysis, build predictive models using scikit-learn, pandas, and visualization tools. Experience with machine learning preferred.",
+    "skills": ["python", "pandas", "scikit-learn", "ml"]
+  },
+  {
+    "id": 3,
+    "title": "Frontend Developer Intern",
+    "description": "Build interactive UIs using React, TypeScript, CSS. Work closely with designers to implement responsive web applications.",
+    "skills": ["react", "typescript", "css", "javascript"]
+  },
+  {
+    "id": 4,
+    "title": "DevOps Intern",
+    "description": "Assist with CI/CD pipelines, Docker, Kubernetes, cloud deployments (AWS). Monitor and optimize infrastructure.",
+    "skills": ["docker", "kubernetes", "aws", "ci/cd"]
+  },
+  {
+    "id": 5,
+    "title": "NLP Research Intern",
+    "description": "Work on natural language processing tasks, text preprocessing, transformers, and evaluation metrics.",
+    "skills": ["nlp", "transformers", "python", "pytorch"]
+  },
+  {
+    "id": 6,
+    "title": "Product Management Intern",
+    "description": "Work with cross-functional teams to define product requirements and perform market research.",
+    "skills": ["communication", "research", "product"]
+  },
+  {
+    "id": 7,
+    "title": "Computer Vision Intern",
+    "description": "Develop and evaluate computer vision models using OpenCV and deep learning frameworks.",
+    "skills": ["computer vision", "opencv", "deep learning"]
+  },
+  {
+    "id": 8,
+    "title": "Full Stack Intern",
+    "description": "Develop full-stack features using Node.js, React, databases, and cloud services.",
+    "skills": ["node.js", "react", "sql", "cloud"]
+  },
+
+  {"sector": "Travel & Hospitality", "opportunities": []},
+  {"sector": "Healthcare", "opportunities": []},
+  {"sector": "Housing", "opportunities": []},
+  {"sector": "Infrastructure & Construction", "opportunities": []},
+  {"sector": "IT and Software Development", "opportunities": []},
+  {"sector": "Leather and products", "opportunities": []},
+  {"sector": "Manufacturing & Industrial", "opportunities": []},
+  {"sector": "Media, Entertainment & Education", "opportunities": []},
+  {"sector": "Metals & Mining", "opportunities": []},
+  {"sector": "Oil, Gas & Energy", "opportunities": []},
+  {"sector": "Pharmaceutical", "opportunities": []},
+  {"sector": "Agriculture and allied", "opportunities": []},
+  {"sector": "Automotive", "opportunities": []},
+  {"sector": "Aviation & Defence", "opportunities": []},
+  {"sector": "Banking and financial Services", "opportunities": []},
+  {"sector": "Cement & Building Materials", "opportunities": []},
+  {"sector": "Chemical Industry", "opportunities": []},
+  {"sector": "Consulting Services", "opportunities": []},
+  {"sector": "Diversified Conglomerates", "opportunities": []},
+  {"sector": "FMCG (Fast-Moving Consumer Goods)", "opportunities": []},
+  {"sector": "Gems & Jewellery", "opportunities": []}
+]
